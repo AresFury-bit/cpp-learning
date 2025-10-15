@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Maks\\source\\repos\\cpp-learning\\cpp-learning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1894F48C-069B-4AC3-8D35-EB307529A97F}|StudentClass\\StudentClass.vcxproj|C:\\Users\\Maks\\source\\repos\\cpp-learning\\cpp-learning\\StudentClass\\StudentClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1894F48C-069B-4AC3-8D35-EB307529A97F}|StudentClass\\StudentClass.vcxproj|solutionrelative:StudentClass\\StudentClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentClass.cpp",
+              "DocumentMoniker": "C:\\Users\\Maks\\source\\repos\\cpp-learning\\cpp-learning\\StudentClass\\StudentClass.cpp",
+              "RelativeDocumentMoniker": "StudentClass\\StudentClass.cpp",
+              "ToolTip": "C:\\Users\\Maks\\source\\repos\\cpp-learning\\cpp-learning\\StudentClass\\StudentClass.cpp",
+              "RelativeToolTip": "StudentClass\\StudentClass.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-15T21:25:57.259Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
